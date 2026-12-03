@@ -33,3 +33,5 @@ __pycache__/
 output/
 *.dmg
 .devcontainer/devcontainer-lock.json
+build_boot.ps1
+build_fw.ps1
